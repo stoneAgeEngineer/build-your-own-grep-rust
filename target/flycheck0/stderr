@@ -1,0 +1,4 @@
+error: rustc 1.93.1 is not supported by the following packages:
+  codecrafters-grep@0.1.0 requires rustc 1.95
+  codecrafters-grep@0.1.0 requires rustc 1.95
+
